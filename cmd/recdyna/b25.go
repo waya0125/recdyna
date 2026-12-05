@@ -9,8 +9,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/waya0125/recdyna/internal/b25"
-	"github.com/waya0125/recdyna/internal/bcas"
+	"github.com/waya0125/go-dtv/b25"
+	"github.com/waya0125/go-dtv/bcas"
 	"github.com/waya0125/recdyna/internal/dyud200"
 )
 

@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/waya0125/recdyna/internal/usbfs"
+	"github.com/waya0125/go-dtv/usbfs"
 )
 
 // DeviceID は DY-UD200 の USB VID/PID。

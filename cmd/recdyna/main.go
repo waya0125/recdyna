@@ -21,8 +21,8 @@ import (
 	"syscall"
 	"time"
 
+	"github.com/waya0125/go-dtv/tscheck"
 	"github.com/waya0125/recdyna/internal/dyud200"
-	"github.com/waya0125/recdyna/internal/tscheck"
 )
 
 const usage = `使い方: recdyna [オプション] チャンネル 秒 出力先

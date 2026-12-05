@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/waya0125/recdyna/internal/pcsc"
+	"github.com/waya0125/go-dtv/pcsc"
 )
 
 type pcscReader interface {
